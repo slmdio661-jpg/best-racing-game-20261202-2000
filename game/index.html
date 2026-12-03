@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duskline GP — a sunset sprint</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #101319;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    position: relative;
+    width: 1280px;
+    height: 800px;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    background: #232d26;
+    border-radius: 6px;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  }
+  #test-result {
+    display: none;
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="1280" height="800"></canvas>
+    <div id="test-result"></div>
+  </div>
+  <script src="src/rng.js"></script>
+  <script src="src/track.js"></script>
+  <script src="src/car.js"></script>
+  <script src="src/ai.js"></script>
+  <script src="src/input.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/ui.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
